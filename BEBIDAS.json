@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nome": "Heineken",
+    "categoria": "Cerveja",
+    "pais": "Holanda"
+  },
+  {
+    "id": 2,
+    "nome": "Tanqueray",
+    "categoria": "Gin",
+    "pais": "Reino Unido"
+  },
+  {
+    "id": 3,
+    "nome": "Coca-Cola",
+    "categoria": "Refrigerante",
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 4,
+    "nome": "Jack Daniel's",
+    "categoria": "Whisky",
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 5,
+    "nome": "Budweiser",
+    "categoria": "Cerveja",
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 6,
+    "nome": "Bombay Sapphire",
+    "categoria": "Gin",
+    "pais": "Reino Unido"
+  },
+  {
+    "id": 7,
+    "nome": "Pepsi",
+    "categoria": "Refrigerante",
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 8,
+    "nome": "Jameson",
+    "categoria": "Whisky",
+    "pais": "Irlanda"
+  },
+  {
+    "id": 9,
+    "nome": "Stella Artois",
+    "categoria": "Cerveja",
+    "pais": "Bélgica"
+  },
+  {
+    "id": 10,
+    "nome": "Beefeater",
+    "categoria": "Gin",
+    "pais": "Reino Unido"
+  },
+  {
+    "id": 11,
+    "nome": "Sprite",
+    "categoria": "Refrigerante",
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 12,
+    "nome": "Glenfiddich",
+    "categoria": "Whisky",
+    "pais": "Escócia"
+  },
+  {
+    "id": 13,
+    "nome": "Corona Extra",
+    "categoria": "Cerveja",
+    "pais": "México"
+  },
+  {
+    "id": 14,
+    "nome": "Gordon's",
+    "categoria": "Gin",
+    "pais": "Reino Unido"
+  },
+  {
+    "id": 15,
+    "nome": "Fanta",
+    "categoria": "Refrigerante",
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 16,
+    "nome": "Beats",
+    "categoria": "Cerveja",
+    "pais": "Brasil"
+  }
+]

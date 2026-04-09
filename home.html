@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block titulo %}Início{% endblock %}
+
+{% block conteudo %}
+<section class="hero">
+    <h1>Avalie suas bebidas favoritas</h1>
+
+    <div class="hero-buttons">
+        <a class="button" href="{{ url_for('listar_bebidas') }}">Explorar bebidas</a>
+        <a class="button button-secondary" href="{{ url_for('ver_reviews') }}">Ver reviews</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Bebidas já cadastradas</h2>
+
+    <div class="grid">
+        {% for bebida in bebidas %}
+            <article class="card">
+                <h3>
+                    <a href="{{ url_for('detalhe_bebida', bebida_id=bebida['id']) }}">
+                        {{ bebida['nome'] }}
+                    </a>
+                </h3>
+                <p class="muted">{{ bebida['categoria'] }} · {{ bebida['pais'] }}</p>
+                <p>{{ quantidade_reviews[bebida['id']] }} review(s)</p>
+                <p>Nota média: {{ medias[bebida['id']] }}</p>
+            </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

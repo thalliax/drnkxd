@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block titulo %}Nova bebida{% endblock %}
+
+{% block conteudo %}
+<section class="section">
+    <h1>Cadastrar nova bebida</h1>
+
+    {% if erro %}
+        <div class="error-box">{{ erro }}</div>
+    {% endif %}
+
+    <form method="post" class="review-form card">
+        <div>
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" value="{{ nome }}" required>
+        </div>
+
+        <div>
+            <label for="categoria">Categoria</label>
+            <input id="categoria" name="categoria" value="{{ categoria }}" required>
+        </div>
+
+        <div>
+            <label for="pais">País</label>
+            <input id="pais" name="pais" value="{{ pais }}" required>
+        </div>
+
+        <button type="submit">Salvar bebida</button>
+    </form>
+</section>
+{% endblock %}

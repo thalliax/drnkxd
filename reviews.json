@@ -1,0 +1,30 @@
+[
+  {
+    "bebida_id": 1,
+    "bebida_nome": "Heineken",
+    "usuario": "thallia",
+    "nota": 4.0,
+    "comentario": "Leve e fácil de beber."
+  },
+  {
+    "bebida_id": 2,
+    "bebida_nome": "Tanqueray",
+    "usuario": "bia",
+    "nota": 4.5,
+    "comentario": "Muito bom para gin tônica."
+  },
+  {
+    "bebida_id": 4,
+    "bebida_nome": "Jack Daniel's",
+    "usuario": "rafa",
+    "nota": 4.0,
+    "comentario": "Mais forte e marcante."
+  },
+  {
+    "bebida_id": 3,
+    "bebida_nome": "Coca-Cola",
+    "usuario": "Thallia",
+    "nota": 5.0,
+    "comentario": "Amo"
+  }
+]

@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block titulo %}{{ bebida['nome'] }}{% endblock %}
+
+{% block conteudo %}
+<section class="section">
+    <h1>{{ bebida['nome'] }}</h1>
+    <p class="muted">{{ bebida['categoria'] }} · {{ bebida['pais'] }}</p>
+    <p>{{ reviews|length }} review(s) · Nota média {{ media }}</p>
+
+    <p>
+        <a class="button" href="{{ url_for('nova_review', bebida_id=bebida['id']) }}">
+            Dar review
+        </a>
+    </p>
+</section>
+
+{% if mostrar_formulario %}
+<section class="section">
+    <h2>Nova review</h2>
+
+    {% if erro %}
+        <div class="error-box">{{ erro }}</div>
+    {% endif %}
+
+    <form method="post" class="review-form card">
+        <div>
+            <label for="usuario">Seu nome</label>
+            <input id="usuario" name="usuario" value="{{ usuario }}" required>
+        </div>
+
+        <div>
+            <label for="nota">Nota</label>
+            <input
+                id="nota"
+                name="nota"
+                type="number"
+                min="0"
+                max="5"
+                step="0.5"
+                value="{{ nota }}"
+                required
+            >
+        </div>
+
+        <div>
+            <label for="comentario">Comentário</label>
+            <textarea id="comentario" name="comentario" rows="5" required>{{ comentario }}</textarea>
+        </div>
+
+        <button type="submit">Salvar review</button>
+    </form>
+</section>
+{% endif %}
+
+<section class="section">
+    <h2>Reviews dessa bebida</h2>
+
+    {% if reviews %}
+        {% for review in reviews %}
+            <div class="review-item">
+                <strong>{{ review['usuario'] }}</strong>
+                <p>Nota: {{ review['nota'] }}</p>
+                <p>{{ review['comentario'] }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <div class="empty">Ainda não existe review para essa bebida.</div>
+    {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block titulo %}Bebidas{% endblock %}
+
+{% block conteudo %}
+<section class="section">
+    <h1>Pesquisar bebidas</h1>
+
+    <div class="hero-buttons">
+        <a class="button" href="{{ url_for('nova_bebida') }}">Cadastrar bebida</a>
+    </div>
+
+    <form method="get" class="search-form">
+        <div class="search-row">
+            <input
+                type="text"
+                name="q"
+                placeholder="Nome, categoria ou país"
+                value="{{ busca }}"
+            >
+            <button type="submit">Buscar</button>
+        </div>
+
+        <div>
+            <label for="ordenar">Ordenar por</label>
+            <select id="ordenar" name="ordenar">
+                <option value="nome" {% if ordenar == "nome" %}selected{% endif %}>Nome</option>
+                <option value="nota" {% if ordenar == "nota" %}selected{% endif %}>Nota média</option>
+                <option value="reviews" {% if ordenar == "reviews" %}selected{% endif %}>Quantidade de reviews</option>
+            </select>
+        </div>
+    </form>
+
+    {% if bebidas %}
+        <div class="grid">
+            {% for bebida in bebidas %}
+                <article class="card">
+                    <h2>
+                        <a href="{{ url_for('detalhe_bebida', bebida_id=bebida['id']) }}">
+                            {{ bebida['nome'] }}
+                        </a>
+                    </h2>
+                    <p class="muted">{{ bebida['categoria'] }} · {{ bebida['pais'] }}</p>
+                    <p>{{ quantidade_reviews[bebida['id']] }} review(s)</p>
+                    <p>Nota média: {{ medias[bebida['id']] }}</p>
+                </article>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="empty">Nenhuma bebida encontrada.</div>
+    {% endif %}
+</section>
+{% endblock %}
